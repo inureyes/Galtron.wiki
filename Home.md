@@ -22,7 +22,7 @@ Welcome to the Galtron wiki!
     Otherwise, please refer to the update section of the pip package.
  3. Fork the Galtron repository and save files into your local computer.
  4. In cmd, move to the place where the Galtron repository exists,
-    and enter "python main.py".
+    and enter `python main.py`.
 ## 플레이 방법
 
 ### 1. About Menu
