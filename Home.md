@@ -25,6 +25,64 @@ Welcome to the Galtron wiki!
     and enter "python main.py".
 ## 플레이 방법
 
+### 1. About Menu
+
+If you execute **Galtron** using `python main.py` or `python3 main.py` or `etc`,
+you can see the menu containing the following button.
+
+* `PLAY`
+* `ABOUT`
+* `SETTINGS`
+* `QUIT`
+
+#### 1.1. Click `PLAY` button
+
+If you click `PLAY` button, you can see the screen containing the following button.
+
+* `GREY`, `RED`, `BLUE`, `MENU`, `QUIT` 
+
+##### 1.1.1. GREY, RED, BLUE buttons
+
+`GREY`, `RED`,and `BLUE` buttons are the color that you can select for your ship. 
+
+Select the color tou want, and click. you can then see the screen where you can play, and the screen contains the following buttons. 
+
+* `PLAY` : You can finally play the game
+
+* `MENU` : You can go to the menu
+
+* `QUIT` : You can exit the game
+
+##### 1.1.2. MENU button
+
+If you click `MENU` button instead of selecting the color buttons, you can go to the menu. 
+
+##### 1.1.3. QUIT button 
+
+You can exit the game.
+
+#### 1.2. Click `ABOUT` button 
+
+If you click this, you can see things about how to use keys and the game.
+
+* ABOUT : brief description of the game.
+
+* USE KEYS : how to use the keys for playing the game. 
+
+#### 1.3. Click `SETTINGS` button 
+
+If you click this, you can see the screen containing the following buttons.
+
+* `MENU` : You can go to the menu.
+
+* `INVERT` : You can change the color of buttons and screen.
+
+* `QUIT` : You can exit the game.
+
+#### 1.4. Click `QUIT` button
+
+You can exit the game.
+
 ## 플레이 규칙
 
 ## 개발 참여 방법
