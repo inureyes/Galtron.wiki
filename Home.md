@@ -3,7 +3,7 @@ Welcome to the Galtron wiki!
 # Galtron
 
 ## 소개
- - This game is for shooting game.
+ - This game is a shooting game.
 ## 설치 및 실행 방법
  1. Install python 2.7 and pygame
     ## Download Link
