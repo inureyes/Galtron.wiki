@@ -15,9 +15,9 @@ Welcome to the Galtron wiki!
         your computer is for window 64bit, you could download this file:
         pygame‑1.9.3‑cp27‑cp27m‑win_amd64.whl
         If python version is 3.5 → cp35, 3.6 → cp36.
- 2. Execute cmd and enter python -m pip install [pygame installation file's route]
+ 2. Execute cmd and enter `python -m pip install [pygame installation file's route]`
     If the command window prints "successfully", its installation is successful.
-    Alternatively, after you installed it, enter "python" and "import pygame" and
+    Alternatively, after you installed it, enter `python` and `import pygame` and
     if there aren't any error messages, its installation is successful.
     Otherwise, please refer to the update section of the pip package.
  3. Fork the Galtron repository and save files into your local computer.
