@@ -9,7 +9,7 @@ Welcome to the Galtron wiki!
     ## Download Link
     - python 2.7 - http://www.python.org
     - pygame - http://www.pygame.org/downloads.shtml
-    Download the execution file from above websites for appropriate OS version
+    * Download the execution file from above websites for appropriate OS version
     and python version.
     ex) If the pygame version is 1.9.3, python version is 2.7.x and
         your computer is for window 64bit, you could download this file:
@@ -24,7 +24,7 @@ Welcome to the Galtron wiki!
  4. In cmd, move to the place where the Galtron repository exists,
     and enter "python main.py".
 ## 플레이 방법
- 
+
 ## 플레이 규칙
 
 ## 개발 참여 방법
