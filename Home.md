@@ -91,7 +91,7 @@ You can exit the game.
 
 ## 플레이 규칙(Play Rules)
 
-Objective of this is simple.  
+Objective of this game is simple.  
 
 Eliminate all of aliens until you lose all of your life and challenge to high score!
 
