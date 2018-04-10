@@ -2,9 +2,15 @@ Welcome to the Galtron wiki!
 
 # Galtron
 
-## 소개
- - This game is a shooting game.
-## 설치 및 실행 방법
+## 소개(Introduction)
+ > - Galtron is 2D shooting game base on Python(py game)  
+
+This game is project of OSS-Developement lecture course in Hanyang University.  
+So, this is developed by college students.   
+And this will be submitted to Open Source Competitive Exhibition of Korea.  
+If you want more information, look around other article of Wiki. 
+ 
+## 설치 및 실행 방법(Installation and Running)
  1. Install python 2.7 and pygame
     ## Download Link
     - python 2.7 - http://www.python.org
@@ -23,7 +29,7 @@ Welcome to the Galtron wiki!
  3. Fork the Galtron repository and save files into your local computer.
  4. In cmd, move to the place where the Galtron repository exists,
     and enter `python main.py` or `python3 main.py`.
-## 플레이 방법
+## 플레이 방법(How to Play)
 
 ### 1. About Menu
 
@@ -83,8 +89,24 @@ If you click this, you can see the screen containing the following buttons.
 
 You can exit the game.
 
-## 플레이 규칙
+## 플레이 규칙(Play Rules)
 
-## 개발 참여 방법
+Objective of this is simple.  
 
-## 개발자 문서
+Eliminate all of aliens until you lose all of your life and challenge to high score!
+
+## 개발 참여 방법(Contact us)
+
+> - Don't forget Checking your develop environment is proper! :)  
+    * Python 2.7 or later  
+    * Python 3.6.3 or later  
+    * Pygame
+
+Basically, this game is part of College Education project.    
+But if you want to tease up this, we will not block you.  
+After our course is over, you can freely join this project!
+To join this project, contact to **inureyes**.  
+He is our good professor and owner of this repo(actually, he taking a roll of "generous dictator" in this repo)  
+Feel free to join! :)
+
+## 개발자 문서(Developer Document)
