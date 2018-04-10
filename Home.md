@@ -106,7 +106,9 @@ Basically, this game is part of College Education project.
 But if you want to tease up this, we will not block you.  
 After our course is over, you can freely join this project!
 To join this project, contact to **inureyes**.  
-He is our good professor and owner of this repo(actually, he taking a roll of "generous dictator" in this repo)  
+He is our good professor and owner of this repository  
+(actually, he taking a roll of "generous dictator" in this repo)  
+
 Feel free to join! :)
 
 ## 개발자 문서(Developer Document)
