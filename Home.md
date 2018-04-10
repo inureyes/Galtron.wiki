@@ -28,7 +28,7 @@ Welcome to the Galtron wiki!
 ### 1. About Menu
 
 If you execute **Galtron** using `python main.py` or `python3 main.py` or `etc`,
-you can see the menu containing the following button.
+you can see the menu containing the following buttons.
 
 * `PLAY`
 * `ABOUT`
@@ -37,7 +37,7 @@ you can see the menu containing the following button.
 
 #### 1.1. Click `PLAY` button
 
-If you click `PLAY` button, you can see the screen containing the following button.
+If you click `PLAY` button, you can see the screen containing the following buttons.
 
 * `GREY`, `RED`, `BLUE`, `MENU`, `QUIT` 
 
@@ -45,7 +45,7 @@ If you click `PLAY` button, you can see the screen containing the following butt
 
 `GREY`, `RED`,and `BLUE` buttons are the color that you can select for your ship. 
 
-Select the color tou want, and click. you can then see the screen where you can play, and the screen contains the following buttons. 
+Select the color you want, and click. you can then see the screen where you can play, and the screen contains the following buttons. 
 
 * `PLAY` : You can finally play the game
 
