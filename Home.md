@@ -45,6 +45,9 @@ you can see the menu containing the following buttons.
 
 If you click `PLAY` button, you can see the screen containing the following buttons.
 
+* `Hard`, `Normal`, `QUIT` 
+Select the level you want, and click. You can see the screen containing the following buttons.
+
 * `GREY`, `RED`, `BLUE`, `MENU`, `QUIT` 
 
 ##### 1.1.1. GREY, RED, BLUE buttons
