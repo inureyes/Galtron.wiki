@@ -46,7 +46,7 @@ you can see the menu containing the following buttons.
 If you click `PLAY` button, you can see the screen containing the following buttons.
 
 * `Hard`, `Normal`, `QUIT` 
-Select the level you want, and click. You can see the screen containing the following buttons.
+Select the difficulty you want, and click. You can see the screen containing the following buttons.
 
 * `GREY`, `RED`, `BLUE`, `MENU`, `QUIT` 
 
@@ -115,8 +115,18 @@ You can exit the game.
 ## 플레이 규칙(Play Rules)
 
 Objective of this game is simple.  
-
 Eliminate all of aliens until you lose all of your life and challenge to high score!
+
+### Use the power shot
+You can shoot and kill enemies. If you shoot continuously, the gauge fills up, and you can shoot power shots when you are done. It is more powerful than a regular shot.
+
+### Raise the level
+If the score is above a certain point, the level is raised. From level 5 onwards the 'boss character' will appear. 
+
+### After the game
+You can check your score on the final page of Galtron. Get a high score. Good luck!
+
+
 
 ## 개발 참여 방법(Contact us)
 
