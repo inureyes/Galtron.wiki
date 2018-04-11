@@ -92,6 +92,26 @@ If you click this, you can see the screen containing the following buttons.
 
 You can exit the game.
 
+### 2. Manipulation
+
+* `Arrow Keys` : Move
+
+* `Space` : Shot
+
+* `Tab` : Change Shot Type
+
+* `X` : Ultimate
+
+* `P` : Pause
+
+* `F12` : Reset Game
+
+* `Q` : Game Speed Down
+
+* `R` : Game Speed Restore
+
+* `ESC` : Quit Game
+
 ## 플레이 규칙(Play Rules)
 
 Objective of this game is simple.  
