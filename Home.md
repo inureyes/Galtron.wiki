@@ -117,13 +117,13 @@ You can exit the game.
 Objective of this game is simple.  
 Eliminate all of aliens until you lose all of your life and challenge to high score!
 
-### Use the power shot
+#### Use the power shot
 You can shoot and kill enemies. If you shoot continuously, the gauge fills up, and you can shoot power shots when you are done. It is more powerful than a regular shot.
 
-### Raise the level
+#### Raise the level
 If the score is above a certain point, the level is raised. From level 5 onwards the 'boss character' will appear. 
 
-### After the game
+#### After the game
 You can check your score on the final page of Galtron. Get a high score. Good luck!
 
 
