@@ -108,7 +108,9 @@ You can exit the game.
 
 * `Q` : Game Speed Down
 
-* `R` : Game Speed Restore
+* `R` : BGM OFF
+
+* `T` : BGM ON
 
 * `ESC` : Quit Game
 
