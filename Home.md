@@ -108,6 +108,8 @@ You can exit the game.
 
 * `Q` : Game Speed Down
 
+* `W` : Game Speed Up
+
 * `R` : BGM OFF
 
 * `T` : BGM ON
