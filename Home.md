@@ -74,9 +74,9 @@ You can exit the game.
 
 If you click this, you can see things about how to use keys and the game.
 
-* ABOUT : brief description of the game.
+* ABOUT : brief description of the game and explain item.
 
-* USE KEYS : how to use the keys for playing the game. 
+* USE KEYS : how to use the keys for playing the game.(Use keyboard layout) 
 
 #### 1.3. Click `SETTINGS` button 
 
